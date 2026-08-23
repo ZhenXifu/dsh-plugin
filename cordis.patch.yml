@@ -1,0 +1,8 @@
+# dsh bundle layer: mount the collapsible model groups plugin.
+# The host half (dsh/index.js, a pure-UI no-op) registers via the package root
+# export so the package appears in the host Loader; the browser half is
+# discovered through the package.json dsh.client declaration and shadows the
+# shipped conversation.input.model seat with a collapsible variant.
+- insert:
+    - id: collapsible-models
+      name: 'dsh-collapsible-models'
