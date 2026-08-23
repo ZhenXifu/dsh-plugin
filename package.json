@@ -1,6 +1,6 @@
 {
   "name": "dsh-collapsible-models",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH client plugin: collapsible model-provider groups in the composer model picker — click a provider row to fold or unfold its models",
   "type": "module",
   "main": "./dsh/index.js",
@@ -41,7 +41,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zheng_yang/dsh-collapsible-models.git"
+    "url": "git+https://github.com/ZhenXifu/dsh-plugin.git"
   },
   "scripts": {
     "test": "node test/smoke.mjs"
